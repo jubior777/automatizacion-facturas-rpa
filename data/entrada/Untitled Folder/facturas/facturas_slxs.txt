@@ -1,0 +1,7 @@
+n_cedula;Nombres;Apellidos;Id_tipo;Id_Zona;Id_ciudad;Id_estado
+111;Maria;Duarte;1;1;1;1
+222;Pedro;Perez;2;3;2;2
+333;Juan;Ulloa;2;2;3;1
+444;Claudia;Valencia;1;1;4;2
+555;Milena;Vesga;1;3;1;1
+666;John;Oriz;2;1;2;2
